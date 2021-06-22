@@ -58,14 +58,14 @@ plugins:
   - jekyll-include-cache
 
 author:
-  name   : "First Lastname"
+  name   : "Shashank Gupta"
   avatar : "/assets/images/bio-photo.jpg"
   bio    : ""
   links:
     - label: "GitHub"
       icon: "fab fa-fw fa-github"
       url: "https://github.com/shngt"
-    - label: "Twitter"
+    - label: "LinkedIn"
       icon: "fab fa-fw fa-linkedin"
       url: "https://www.linkedin.com/in/shashank-gupta-8ba671160/"
     - label: "Twitter"
@@ -77,7 +77,7 @@ footer:
     - label: "GitHub"
       icon: "fab fa-fw fa-github"
       url: "https://github.com/shngt"
-    - label: "Twitter"
+    - label: "LinkedIn"
       icon: "fab fa-fw fa-linkedin"
       url: "https://www.linkedin.com/in/shashank-gupta-8ba671160/"
     - label: "Twitter"
