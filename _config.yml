@@ -59,7 +59,7 @@ plugins:
 
 author:
   name   : "Shashank Gupta"
-  avatar : "/assets/images/bio-photo.jpg"
+  avatar : "/assets/images/shashank-bio-photo.jpg"
   bio    : ""
   links:
     - label: "GitHub"
