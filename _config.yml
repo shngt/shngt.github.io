@@ -13,7 +13,7 @@
 # you will see them accessed via {{ site.title }}, {{ site.email }}, and so on.
 # You can create any custom variable you would like, and they will be accessible
 # in the templates via {{ site.myvariable }}.
-title: Shashank Gupta 
+title: Shashank Gupta
 email: sha.gpt4@gmail.com
 description: >- # this means to ignore newlines until "baseurl:"
   Write an awesome description for your new site here. You can edit this
@@ -60,7 +60,7 @@ plugins:
 author:
   name   : "Shashank Gupta"
   avatar : "/assets/images/shashank-bio-photo.jpg"
-  bio    : ""
+  bio    : "Quantitative developer at Goldman Sachs"
   links:
     - label: "E-mail"
       icon: "fab fa-fw fas fa-envelope"
@@ -91,17 +91,17 @@ footer:
       url: "https://twitter.com/onetwoshashasha"
 
 defaults:
-  # _posts
-  - scope:
-      path: ""
-      type: posts
-    values:
-      layout: single
-      author_profile: true
-      read_time: true
-      comments: true
-      share: true
-      related: true
+  # # _posts
+  # - scope:
+  #     path: ""
+  #     type: posts
+  #   values:
+  #     layout: single
+  #     author_profile: true
+  #     read_time: true
+  #     comments: true
+  #     share: true
+  #     related: true
   # _pages
   - scope:
       path: "_pages"
