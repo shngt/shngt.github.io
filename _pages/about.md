@@ -1,8 +1,7 @@
 ---
-permalink: /about/
-title: "About"
+permalink: /
+title: ""
+classes: wide
 ---
 
-Tempor velit sint sunt ipsum tempor enim ad qui ullamco. Est dolore anim ad velit duis dolore minim sunt aliquip amet commodo labore. Ut eu pariatur aute ea aute excepteur laborum. Esse ea esse excepteur minim mollit qui cillum excepteur ex dolore magna. Labore deserunt fugiat incididunt incididunt sint ea. Consequat dolore aute laboris quis proident quis non et est consectetur ex eiusmod sit culpa.
-
-Cupidatat ea do et in excepteur in. Ad nostrud ut est esse eu duis ea sunt eiusmod. Aliquip tempor veniam sint elit fugiat. Velit incididunt laboris amet incididunt labore dolore irure velit excepteur commodo deserunt laborum. Consectetur eu fugiat veniam veniam Lorem labore magna eiusmod. Ea occaecat reprehenderit pariatur consectetur minim labore ut aliquip.
+Hi, welcome to my home page! I've been a quantitative developer at [Goldman Sachs](https://www.goldmansachs.com/) for the past year. I graduated from [IIT Kanpur](https://www.iitk.ac.in/) in 2020 with a Bachelor's degree in Electrical Engineering. In college, I was fortunate to work under professors such as [Piyush Rai](https://www.cse.iitk.ac.in/users/piyush/), [Yao Wang](https://engineering.nyu.edu/faculty/yao-wang) and [Ashutosh Modi](https://ashutosh-modi.github.io/) to explore the use of deep learning and probabilistic in various real-world applications.
