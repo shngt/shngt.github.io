@@ -82,14 +82,12 @@
   .paper-desc { margin:12px 0 0; }
   .award { color:var(--award); }
 
-  /* ---- simple cv lists ---- */
+  /* ---- cv lists (date-led, Saini-style) ---- */
   .cv { padding:0 16px; }
-  .cv-list { list-style:none; margin:10px 0 0; padding:0; display:flex; flex-direction:column; gap:12px; }
-  .cv-list li { display:grid; grid-template-columns:minmax(0,1fr) auto; gap:4px 16px; align-items:baseline; }
-  .cv-list .what { }
-  .cv-list .what .org { font-weight:700; }
-  .cv-list .what .det { color:var(--text); }
-  .cv-list .when { color:var(--text-muted); white-space:nowrap; text-align:right; }
+  .cv ul { margin:10px 0 0; padding-left:1.5em; }
+  .cv li { margin:0 0 6px; line-height:1.5; }
+  .cv .date-col { display:inline-block; width:7.5em; color:var(--text-muted); }
+  .cv .org { font-weight:700; }
 
   .inline-list { padding:0 16px; margin-top:10px; }
   .inline-list p { margin:0 0 8px; }
@@ -110,8 +108,7 @@
     .thumb { width:104px; height:104px; }
     .thumb .acro { font-size:14px; }
     .thumb .vn { font-size:10px; }
-    .cv-list li { grid-template-columns:1fr; }
-    .cv-list .when { text-align:left; }
+    .cv .date-col { width:6.5em; }
     .site-footer { padding:0 16px; }
   }
 </style>
@@ -153,19 +150,19 @@
 
   <section class="cv">
     <h2>Experience</h2>
-    <ul class="cv-list">
-      <li><span class="what"><span class="org">Adobe</span> &mdash; <span class="det">Research Intern, Video Generation</span></span><span class="when">Summer 2026</span></li>
-      <li><span class="what"><span class="org">Amazon</span> &mdash; <span class="det">Research Science Intern, Video Compression &amp; Perception Science</span></span><span class="when">Summer 2025</span></li>
-      <li><span class="what"><span class="org">Ericsson</span> &mdash; <span class="det">Research Intern, AI &amp; VR Research (point-cloud quality)</span></span><span class="when">Summer 2024</span></li>
-      <li><span class="what"><span class="org">Goldman Sachs</span> &mdash; <span class="det">Quantitative Strategist, Private Wealth Management Strategies</span></span><span class="when">2020 &ndash; 2022</span></li>
+    <ul>
+      <li><span class="date-col">Summer 2026</span> <span class="org">Adobe</span> &mdash; Research Intern, Video Generation</li>
+      <li><span class="date-col">Summer 2025</span> <span class="org">Amazon</span> &mdash; Research Science Intern, Video Compression &amp; Perception Science</li>
+      <li><span class="date-col">Summer 2024</span> <span class="org">Ericsson</span> &mdash; Research Intern, AI &amp; VR Research (point-cloud quality)</li>
+      <li><span class="date-col">2020 &ndash; 2022</span> <span class="org">Goldman Sachs</span> &mdash; Quantitative Strategist, Private Wealth Management Strategies</li>
     </ul>
   </section>
 
   <section class="cv">
     <h2>Education</h2>
-    <ul class="cv-list">
-      <li><span class="what"><span class="org">The University of Texas at Austin</span> &mdash; <span class="det">PhD, Electrical &amp; Computer Engineering (Decision &amp; Information Sciences)</span></span><span class="when">2022 &ndash; 2027</span></li>
-      <li><span class="what"><span class="org">Indian Institute of Technology Kanpur</span> &mdash; <span class="det">B.Tech, Electrical Engineering</span></span><span class="when">2016 &ndash; 2020</span></li>
+    <ul>
+      <li><span class="date-col">2022 &ndash; 2027</span> <span class="org">UT Austin</span> &mdash; PhD, Electrical &amp; Computer Engineering (Decision &amp; Information Sciences)</li>
+      <li><span class="date-col">2016 &ndash; 2020</span> <span class="org">IIT Kanpur</span> &mdash; B.Tech, Electrical Engineering</li>
     </ul>
   </section>
 
