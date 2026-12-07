@@ -45,22 +45,25 @@
     width:100%; height:auto; display:block; object-fit:cover;
     border-radius:50%;
   }
-  .name { padding-top:20px; margin:0 0 14px; font-weight:400; font-size:32px; text-align:center; }
-  .bio-text p { margin:0 0 12px; }
-  .bio-links { text-align:center; color:var(--text-muted); margin-top:16px !important; }
+  .name { padding-top:10px; margin:0 0 10px; font-weight:400; font-size:32px; text-align:center; }
+  .bio-text p { margin:0 0 9px; }
+  .bio-links { text-align:center; color:var(--text-muted); margin-top:13px !important; }
 
-  /* ---- section headers ---- */
-  .section-header { padding:16px; }
-  h2 { margin:0; font-weight:400; font-size:22px; }
-  .section-header p { margin:8px 0 0; }
+  /* ---- section rhythm ---- */
+  main.page > section { padding:0 16px; margin-top:20px; }
+  h2 { margin:0 0 3px; font-weight:400; font-size:22px; }
   .highlight { background-color:var(--highlight-bg); }
 
+  /* ---- news ---- */
+  .news ul { margin:5px 0 0; padding-left:1.4em; }
+  .news li { margin:0 0 3px; line-height:1.45; }
+  .news .d { color:var(--text-muted); }
+
   /* ---- papers ---- */
-  .papers { display:flex; flex-direction:column; gap:10px; margin-top:10px; }
-  .paper { display:grid; grid-template-columns:192px minmax(0,1fr); align-items:center; }
-  .paper.highlighted { background-color:var(--highlight-bg); }
-  .paper-media { padding:16px; }
-  .paper-info { padding:8px; }
+  .papers { display:flex; flex-direction:column; gap:4px; }
+  .paper { display:grid; grid-template-columns:184px minmax(0,1fr); align-items:center; }
+  .paper-media { padding:10px 16px; }
+  .paper-info { padding:4px 8px; }
 
   .thumb {
     width:160px; height:160px; display:flex; flex-direction:column;
@@ -79,21 +82,19 @@
   .paper-venue { margin-top:3px; }
   .paper-venue em { font-style:italic; }
   .paper-links { color:var(--text-muted); margin-top:3px; }
-  .paper-desc { margin:12px 0 0; }
+  .paper-desc { margin:7px 0 0; }
   .award { color:var(--award); }
 
   /* ---- cv lists (date-led, Saini-style) ---- */
-  .cv { padding:0 16px; }
-  .cv ul { margin:10px 0 0; padding-left:1.5em; }
-  .cv li { margin:0 0 6px; line-height:1.5; }
+  .cv ul { margin:5px 0 0; padding-left:1.4em; }
+  .cv li { margin:0 0 4px; line-height:1.45; }
   .cv .date-col { display:inline-block; width:7.5em; color:var(--text-muted); }
   .cv .org { font-weight:700; }
 
-  .inline-list { padding:0 16px; margin-top:10px; }
-  .inline-list p { margin:0 0 8px; }
+  .inline-list p { margin:0 0 5px; }
   .inline-list .k { font-weight:700; }
 
-  .site-footer { text-align:right; font-size:13px; color:var(--text-muted); margin-top:24px; padding-top:10px; }
+  .site-footer { text-align:right; font-size:13px; color:var(--text-muted); margin-top:18px; padding:10px 16px 0; }
 
   @media (max-width:640px) {
     .page { padding:0; }
@@ -158,6 +159,19 @@
     </div>
   </header>
 
+  <section class="news">
+    <h2>News</h2>
+    <ul>
+      <li><span class="d">11/2026</span> &mdash; <em>HFVQA</em> accepted at <strong>WACV 2027</strong>.</li>
+      <li><span class="d">09/2026</span> &mdash; Wrapped up a summer at <strong>Adobe Foundry</strong> working on <em>VisCraft</em>, storyboard-conditioned multi-shot video generation.</li>
+      <li><span class="d">07/2026</span> &mdash; <em>GenSP</em> accepted at <strong>ECCV 2026</strong>.</li>
+      <li><span class="d">02/2026</span> &mdash; <em>ReLIQS</em> (resolution-agnostic IQA) accepted at <strong>CVPR 2026</strong>.</li>
+      <li><span class="d">09/2025</span> &mdash; <em>Rectified-CFG++</em> accepted at <strong>NeurIPS 2025</strong>.</li>
+      <li><span class="d">08/2025</span> &mdash; Finished a summer at <strong>Amazon Prime Video</strong> on perceptual video compression.</li>
+      <li><span class="d">06/2025</span> &mdash; <em>PIT-QMM</em> accepted as an <strong>oral</strong> at <strong>ICIP 2025</strong>.</li>
+    </ul>
+  </section>
+
   <section class="cv">
     <h2>Experience</h2>
     <ul>
@@ -176,11 +190,20 @@
     </ul>
   </section>
 
-  <section class="section-header">
-    <h2>Research</h2>
-  </section>
-
   <section class="papers">
+    <h2>Research</h2>
+
+    <article class="paper">
+      <div class="paper-media">
+        <div class="thumb"><span class="acro">VisCraft</span><span class="vn">Under review</span></div>
+      </div>
+      <div class="paper-info">
+        <span class="papertitle">VisCraft: Storyboard-Conditioned Multi-Shot Video Generation</span>
+        <div class="paper-authors"><span class="me">Shashank Gupta</span>, et al.</div>
+        <div class="paper-venue"><em>Under review</em></div>
+        <p class="paper-desc">An end-to-end framework that plans visual states as reference-conditioned storyboards, then synthesizes their transitions with a storyboard-conditioned video model &mdash; for consistent, controllable multi-shot generation.</p>
+      </div>
+    </article>
 
     <article class="paper">
       <div class="paper-media">
